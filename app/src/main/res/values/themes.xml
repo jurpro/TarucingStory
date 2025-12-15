@@ -1,0 +1,11 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+
+    <style name="Base.Theme.TarucingStory" parent="Theme.Material3.DayNight">
+    </style>
+
+    <style name="Theme.TarucingStory" parent="Base.Theme.TarucingStory" >
+        <item name="android:statusBarColor">@android:color/transparent</item>
+        <item name="android:navigationBarColor">@android:color/transparent</item>
+    </style>
+   <!-- <style name="Theme.TarucingStory" parent="Base.Theme.TarucingStory" /> -->
+</resources>

@@ -1,0 +1,71 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.constraintlayout.widget.ConstraintLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/greetings_member_menu">
+
+    <TextView
+        android:id="@+id/greetings_menu_inbox_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/menu_inbox"
+        android:textSize="14sp"
+        android:layout_margin="8dp"
+        app:drawableLeftCompat="@drawable/ic_rounded_mail_24"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toStartOf="parent" />
+
+    <TextView
+        android:id="@+id/greetings_menu_maps_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/menu_maps_all"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        app:drawableLeftCompat="@drawable/ic_rounded_map_24"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/greetings_menu_inbox_text"
+        app:layout_constraintEnd_toStartOf="@id/greetings_menu_all_maps_text"/>
+
+    <TextView
+        android:id="@+id/greetings_menu_all_maps_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/menu_maps"
+        android:textSize="14sp"
+        android:layout_marginTop="8dp"
+        app:drawableLeftCompat="@drawable/ic_rounded_map_24"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@+id/greetings_menu_maps_text"
+        app:layout_constraintEnd_toStartOf="@id/greetings_menu_logout_text"/>
+
+    <TextView
+        android:id="@+id/greetings_menu_logout_text"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="@string/menu_logout"
+        app:drawableLeftCompat="@drawable/ic_baseline_logout_24"
+        android:layout_marginTop="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintStart_toEndOf="@id/greetings_menu_all_maps_text"
+        app:layout_constraintEnd_toStartOf="@id/greetings_menu_profile_icon" />
+
+    <ImageView
+        android:id="@+id/greetings_menu_profile_icon"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:contentDescription="@string/menu_profile"
+        android:src="@drawable/ic_rounded_account_circle_24"
+        android:layout_margin="8dp"
+        app:layout_constraintTop_toTopOf="parent"
+        app:layout_constraintEnd_toEndOf="parent" />
+
+    <View
+        android:layout_width="match_parent"
+        android:layout_height="2dp"
+        android:background="@color/black"
+        android:layout_margin="8dp"
+        app:layout_constraintTop_toBottomOf="@id/greetings_menu_inbox_text" />
+
+</androidx.constraintlayout.widget.ConstraintLayout>
